@@ -96,6 +96,8 @@ button:hover {
     background: #1765c3;
 }
 .page {
+    width:100%;
+    display:block;
     padding: 35px 5%;
 }
 
@@ -172,6 +174,8 @@ button:hover {
 {
     padding: 22px;
     margin-bottom: 20px;
+    width:100%;
+    display:block;
     min-width: 0;
     border: 1px solid #2a4262;
     border-radius: 7px;
@@ -214,6 +218,7 @@ button:hover {
 .table-container
 {
     width: 100%;
+    display:block;
     overflow-x: auto;
 }
 table
@@ -257,4 +262,25 @@ tbody tr.selected-row
 {
     background: #254568;
     outline: 1px solid #438cff;
+}
+/* FORCE FULL WIDTH FLEET PANEL */
+main.page {
+    display: block !important;
+    width: 100% !important;
+}
+
+#fleet {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    flex: none !important;
+    grid-column: 1 / -1 !important;
+}
+
+#fleet .table-container {
+    width: 100% !important;
+}
+
+#fleet table {
+    width: 100% !important;
 }
