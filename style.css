@@ -3,6 +3,13 @@
     margin: 0;
     padding: 0;
 }
+html {
+    scroll-behavior: smooth;
+}
+
+button, input, select {
+    font-family: inherit;
+}
 
 body {
     background: #08111f;
@@ -263,6 +270,91 @@ tbody tr.selected-row
     background: #254568;
     outline: 1px solid #438cff;
 }
+.tbody td:nth-child(3) {
+    color: #39d6a0;
+    font-weight: bold;
+}
+
+.table-note, .metric-note {
+    color: #91a8c5;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+rover-media {
+    margin-top: 25px;
+}
+
+.media-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.media-card {
+    width: 100%;
+    overflow: hidden;
+    background: #0b1627;
+    border: 1px solid #2a4262;
+    border-radius: 10px;
+}
+
+.media-card img,
+.media-card video {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: contain;
+    background: #08111f;
+}
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 1100px) {
+
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .media-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .header-right {
+        flex-wrap: wrap;
+    }
+
+    .section-heading {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page {
+        padding: 20px 4%;
+    }
+
+}
 /* FORCE FULL WIDTH FLEET PANEL */
 main.page {
     display: block !important;
@@ -273,6 +365,7 @@ main.page {
     display: block !important;
     width: 100% !important;
     max-width: none !important;
+
     flex: none !important;
     grid-column: 1 / -1 !important;
 }
